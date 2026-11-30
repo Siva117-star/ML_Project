@@ -1,3 +1,7 @@
+#name:Kotta Sivaganesh
+#email:kottaipsLB10@gmail.com
+#cemail:kottas.bsc23@rvu.edu.in
+#GITHUB ACTIONS LAB10
 name: Python CI Pipeline
 on:
   push:
